@@ -8,15 +8,15 @@ Kanazawa.rb WiKi
 Google Calendar
 
 * HTML
- * http://www.google.com/calendar/embed?src=phalanxware.com_lancqd096dc7fucrkob8fkgaqc%40group.calendar.google.com&ctz=Asia/Tokyo
+ * https://www.google.com/calendar/embed?src=b5bhu4mdb4me2g5d2ephdsvnbk%40group.calendar.google.com&ctz=Asia/Tokyo
 
 * iCAL
- * http://www.google.com/calendar/ical/phalanxware.com_lancqd096dc7fucrkob8fkgaqc%40group.calendar.google.com/public/basic.ics
+ * https://www.google.com/calendar/ical/b5bhu4mdb4me2g5d2ephdsvnbk%40group.calendar.google.com/public/basic.ics
 
 * xml (atom?)
- * http://www.google.com/calendar/feeds/phalanxware.com_lancqd096dc7fucrkob8fkgaqc%40group.calendar.google.com/public/basic
+ * https://www.google.com/calendar/feeds/b5bhu4mdb4me2g5d2ephdsvnbk%40group.calendar.google.com/public/basic
 
 * 埋め込みhtml
 ```
-<iframe src="http://www.google.com/calendar/embed?src=phalanxware.com_lancqd096dc7fucrkob8fkgaqc%40group.calendar.google.com&ctz=Asia/Tokyo" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+<iframe src="https://www.google.com/calendar/embed?src=b5bhu4mdb4me2g5d2ephdsvnbk%40group.calendar.google.com&ctz=Asia/Tokyo" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
 ```
