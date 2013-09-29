@@ -27,5 +27,5 @@
   + レポートページを告知する(各種 SNS / 要 SNS 周りアカウント(現状 @kiyohara のみ))
   + ツイートまとめを作成する(togetter)
   + ツイートまとめを告知する(各種 SNS / 要 SNS 周りアカウント(現状 @kiyohara のみ))
-  + 写真アルバムを作成する(facebook / 要 facebook group 管理者権限(現状 @kiyohara のみ))
+  + 写真アルバムを作成する(30days / 要 30days アカウント(現状 @kiyohara のみ))
   + 写真アルバムを告知する(各種 SNS / 要 SNS 周りアカウント(現状 @kiyohara のみ))
