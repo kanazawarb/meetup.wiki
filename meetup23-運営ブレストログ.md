@@ -1,6 +1,5 @@
-# Kanazawa.rb meetup 24 に向けてのブレスト
 * Date : 2014/07/19 16:00-17:00
-* Author : Kiyohara <tomokazu.kiyohara@gmail.com>
+* Author : Kiyohara - tomokazu.kiyohara@gmail.com
 
 ---
 
