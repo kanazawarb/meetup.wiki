@@ -1,5 +1,5 @@
 * Date : 2015/04/25 16:06-16:26
-* Author : Kiyohara
+* Author : @kiyohara
 
 ---
 
