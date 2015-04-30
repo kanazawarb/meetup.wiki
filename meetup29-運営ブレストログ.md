@@ -1,5 +1,5 @@
 * Date : 2014/01/17 16:50-17:13
-* Author : Kiyohara - tomokazu.kiyohara@gmail.com
+* Author : @kiyohara
 
 ---
 
