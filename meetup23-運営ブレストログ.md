@@ -1,5 +1,5 @@
 * Date : 2014/07/19 16:00-17:00
-* Author : Kiyohara - tomokazu.kiyohara@gmail.com
+* Author : Kiyohara
 
 ---
 
