@@ -19,3 +19,5 @@ meetup のテーマとして取り上げたいネタ
 * ハッカソンでアプリを作る
 * 温泉合宿 / BBQ
 * ブックリーディング(本紹介)
+* Github patchwork
+* terraform%hashicorp
