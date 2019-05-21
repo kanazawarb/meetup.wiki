@@ -21,3 +21,4 @@ meetup のテーマとして取り上げたいネタ
 * ブックリーディング(本紹介)
 * Github patchwork
 * terraform%hashicorp
+* Ruby gemの作成体験
