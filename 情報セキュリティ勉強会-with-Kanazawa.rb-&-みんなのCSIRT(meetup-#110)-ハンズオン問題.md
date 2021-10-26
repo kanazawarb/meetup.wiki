@@ -44,3 +44,21 @@ end
 ヒント  
 例: ^(a+)+$  
 https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS
+
+# Crypto ジャンル入門
+## RSAの例
+* 平文 m = 11 を暗号化する
+* p = 11, q = 13 とする、ここで N = 11 * 13 = 143
+* (p-1)(q-1) = 120 と互いに素な e を 7 とする
+* 7d ≡ 1 (mod 120)
+* 7 * 103 = 721 mod 120 = 1 なので d = 103 である
+
+* 暗号化: Enc(11) = 11^7 mod 143 = 132
+* 復号: Dec(132) = 132^103 mod 143 = 11
+
+## ハンズオン RSA
+
+以下の条件に基づいて、平文を特定してください
+* N = 161
+* 暗号文 = 152
+* e = 19
